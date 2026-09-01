@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TalentAI - AI Resume Screening & Matching Platform API</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>">
+</head>
+<body>
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">🎯</div>
+      <div>
+        <div class="brand-title">TalentAI</div>
+        <div class="brand-subtitle">Staffing API & Screener</div>
+      </div>
+    </div>
+
+    <nav class="nav-menu">
+      <div class="nav-item active" data-tab="dashboard">
+        <span class="nav-icon">📊</span>
+        <span>Dashboard Hub</span>
+      </div>
+      <div class="nav-item" data-tab="upload">
+        <span class="nav-icon">⚡</span>
+        <span>Screening Studio</span>
+      </div>
+      <div class="nav-item" data-tab="ranker">
+        <span class="nav-icon">🏆</span>
+        <span>Ranked Shortlists</span>
+        <span class="nav-badge" id="nav-candidate-count">12</span>
+      </div>
+      <div class="nav-item" data-tab="compare">
+        <span class="nav-icon">⚔</span>
+        <span>Side-by-Side Compare</span>
+      </div>
+      <div class="nav-item" data-tab="api-explorer">
+        <span class="nav-icon">⚙</span>
+        <span>Live API Explorer</span>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="api-status-badge">
+        <span class="status-dot"></span>
+        <span>API Engine Live v1.0</span>
+      </div>
+      <p style="margin-top: 8px; font-size: 10px; color: var(--text-dim);">FastAPI • Python 3.13 • OpenAPI</p>
+    </div>
+  </aside>
+
+  <!-- Main Content Wrapper -->
+  <div class="main-wrapper">
+    
+    <!-- Topbar Header -->
+    <header class="topbar">
+      <div class="page-title-group">
+        <h2>AI Candidate Screening Platform</h2>
+        <p>Autonomous resume parsing & multi-factor match scoring engine for recruitment agencies</p>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn btn-secondary" onclick="window.open('/docs', '_blank')">
+          📑 Swagger API Specs
+        </button>
+        <button class="btn btn-primary" onclick="switchTab('upload')">
+          ⚡ Run AI Screening
+        </button>
+      </div>
+    </header>
+
+    <!-- Scrollable Content Area -->
+    <main class="content-area">
+
+      <!-- TAB 1: Dashboard Hub -->
+      <section id="tab-dashboard" class="tab-section active">
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+          <div class="glass-card stat-card">
+            <div class="stat-icon-wrapper" style="background: rgba(99, 102, 241, 0.15); color: var(--primary);">💼</div>
+            <div>
+              <div class="stat-value" id="stat-active-jobs">4</div>
+              <div class="stat-label">Active Requisitions</div>
+            </div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-icon-wrapper" style="background: rgba(6, 182, 212, 0.15); color: var(--accent-cyan);">👥</div>
+            <div>
+              <div class="stat-value" id="stat-candidates">12</div>
+              <div class="stat-label">Candidate Pool</div>
+            </div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-icon-wrapper" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald);">⚡</div>
+            <div>
+              <div class="stat-value" id="stat-screenings">38</div>
+              <div class="stat-label">AI Screenings Executed</div>
+            </div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-icon-wrapper" style="background: rgba(168, 85, 247, 0.15); color: var(--accent-purple);">🎯</div>
+            <div>
+              <div class="stat-value" id="stat-avg-score">84.2%</div>
+              <div class="stat-label">Avg Shortlist Fit Score</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Jobs Header & Grid -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <h3 style="font-size: 18px; color: #ffffff;">Active Client Job Requisitions</h3>
+          <span style="font-size: 12px; color: var(--text-muted);">Showing live openings from staffing clients</span>
+        </div>
+
+        <div id="jobs-grid" class="job-cards-grid">
+          <!-- Dynamically populated -->
+        </div>
+      </section>
+
+      <!-- TAB 2: AI Screening Studio -->
+      <section id="tab-upload" class="tab-section">
+        <div class="glass-card" style="margin-bottom: 24px;">
+          <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 8px;">⚡ AI Screening & Resume Upload Studio</h3>
+          <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 20px;">
+            Select a target client job requisition, drop candidate resumes (PDF, DOCX, TXT), and configure custom agency directives for instant AI screening.
+          </p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px;">
+            <div class="form-group">
+              <label>Target Job Requisition</label>
+              <select id="upload-job-select" class="form-control">
+                <!-- Dynamically populated -->
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Custom Staffing Directive (Optional)</label>
+              <input type="text" id="agency-directive-input" class="form-control" placeholder="e.g. Must have startup background, prior AWS certification required">
+            </div>
+          </div>
+
+          <!-- Dropzone -->
+          <div id="resume-dropzone" class="dropzone">
+            <div class="dropzone-icon">📄</div>
+            <h4 style="font-size: 16px; color: #ffffff; margin-bottom: 6px;">Drag & Drop Resume Files Here</h4>
+            <p style="font-size: 12px; color: var(--text-muted);">Supports PDF, DOCX, TXT, or JSON resume profiles</p>
+            <input type="file" id="resume-file-input" style="display: none;" accept=".pdf,.docx,.txt,.json">
+          </div>
+
+          <div id="upload-status" style="margin-top: 16px; font-size: 13px; color: var(--accent-cyan); font-weight: 600;"></div>
+
+          <div style="margin-top: 24px; text-align: right;">
+            <button class="btn btn-primary" onclick="triggerBatchScreening()">
+              ⚡ Run AI Match & Rank Candidate Pool
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: Ranked Shortlist -->
+      <section id="tab-ranker" class="tab-section">
+        <div class="glass-card" style="margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div>
+              <h3 style="font-size: 18px; color: #ffffff;">🏆 Candidate Match Rankings & Scorecards</h3>
+              <p style="font-size: 13px; color: var(--text-muted);" id="ranker-job-title">Select a job to view match rankings</p>
+            </div>
+
+            <div style="display: flex; gap: 12px; align-items: center;">
+              <select id="ranker-job-select" class="form-control" style="width: auto;" onchange="selectJobAndGoToRanker(this.value)">
+                <!-- Dynamically populated -->
+              </select>
+              <button class="btn btn-outline-emerald" onclick="exportShortlist('csv')">
+                📥 Export CSV
+              </button>
+              <button class="btn btn-secondary" onclick="exportShortlist('html')">
+                📄 Client Scorecard PDF/HTML
+              </button>
+            </div>
+          </div>
+
+          <!-- Candidates Table -->
+          <table class="candidate-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Candidate Profile</th>
+                <th>Overall Match Score</th>
+                <th>Skill Taxonomy Alignment</th>
+                <th>Experience Fit</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="candidates-ranker-tbody">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 4: Side by Side Compare -->
+      <section id="tab-compare" class="tab-section">
+        <div class="glass-card" style="margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div>
+              <h3 style="font-size: 18px; color: #ffffff;">⚔ Side-by-Side Candidate Comparison</h3>
+              <p style="font-size: 13px; color: var(--text-muted);">Compare up to 3 candidate profiles concurrently on skill overlap, experience depth, and fit metrics.</p>
+            </div>
+            <select id="compare-job-select" class="form-control" style="width: auto;">
+              <!-- Dynamically populated -->
+            </select>
+          </div>
+
+          <div id="compare-container">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: Live API Explorer -->
+      <section id="tab-api-explorer" class="tab-section">
+        <div class="glass-card" style="margin-bottom: 24px;">
+          <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 8px;">⚙ REST API Developer Explorer & Playground</h3>
+          <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 20px;">
+            Test the AI Resume Screening API endpoints live, inspect request JSON payloads, and copy cURL/Python integration code snippets.
+          </p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+            <div>
+              <div class="form-group">
+                <label>Select API Endpoint</label>
+                <select id="api-endpoint-select" class="form-control">
+                  <option value="screen-single">POST /api/v1/screen/single (Single Candidate Screen)</option>
+                  <option value="list-jobs">GET /api/v1/jobs (List Job Requisitions)</option>
+                  <option value="list-candidates">GET /api/v1/candidates (List ATS Candidates)</option>
+                </select>
+              </div>
+
+              <button class="btn btn-primary" style="width: 100%; margin-bottom: 20px;" onclick="executeApiCall()">
+                🚀 Execute Live API Request
+              </button>
+
+              <h4 style="font-size: 13px; color: var(--text-muted); margin-bottom: 8px;">cURL Code Snippet</h4>
+              <div class="code-block" id="curl-code-box">curl -X GET "http://localhost:8000/api/v1/jobs"</div>
+
+              <h4 style="font-size: 13px; color: var(--text-muted); margin-top: 16px; margin-bottom: 8px;">Python Code Snippet</h4>
+              <div class="code-block" id="python-code-box">import requests...</div>
+            </div>
+
+            <div>
+              <h4 style="font-size: 13px; color: var(--accent-cyan); margin-bottom: 8px;">Live API JSON Response Output</h4>
+              <div class="code-block" id="api-result-box" style="height: 380px; overflow-y: auto;">
+Click "Execute Live API Request" to view JSON response payload...
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Candidate Scorecard Drawer Modal -->
+  <div id="candidate-modal" class="modal-overlay">
+    <div class="modal-content">
+      <div id="candidate-modal-body">
+        <!-- Dynamically populated -->
+      </div>
+      <div style="text-align: right; margin-top: 20px; border-top: 1px solid var(--border-color); padding-top: 16px;">
+        <button id="modal-close-btn" class="btn btn-secondary">Close Scorecard</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div id="loading-overlay" class="modal-overlay">
+    <div style="text-align: center; color: #ffffff;">
+      <div class="status-dot" style="width: 24px; height: 24px; margin: 0 auto 16px auto;"></div>
+      <h3 style="font-size: 20px; font-weight: 700;">AI Engine Analyzing Candidate Pool...</h3>
+      <p style="font-size: 13px; color: var(--text-muted);">Extracting skills, computing experience vectors & generating interview prompts...</p>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

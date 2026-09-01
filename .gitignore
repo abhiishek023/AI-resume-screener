@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+
+# Data storage local runtime files (optional - keep seed_data intact)
+*.log
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

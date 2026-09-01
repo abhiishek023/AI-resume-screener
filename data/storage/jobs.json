@@ -1,0 +1,163 @@
+[
+  {
+    "id": "job-101",
+    "title": "Senior Full Stack Engineer (Python & React)",
+    "department": "Engineering",
+    "client_name": "FinTech Velocity Inc.",
+    "location": "Remote / New York, NY",
+    "employment_type": "Full-Time",
+    "salary_range": "$140,000 - $175,000",
+    "description": "We are seeking a Senior Full Stack Engineer to lead design and development of our microservices architecture and client dashboard. Responsibilities include building scalable RESTful APIs in Python (FastAPI/Django), crafting responsive React/TypeScript interfaces, optimizing PostgreSQL databases, and deploying on AWS containerized infrastructure (Docker, Kubernetes).",
+    "required_skills": [
+      "Python",
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "PostgreSQL",
+      "REST API",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "AWS",
+      "Redis",
+      "GraphQL",
+      "CI/CD",
+      "Tailwind CSS"
+    ],
+    "min_experience_years": 5,
+    "required_education": "Bachelor's in Computer Science or equivalent experience",
+    "custom_criteria": [
+      "Startup or high-growth environment experience",
+      "Experience with high-throughput API design"
+    ],
+    "weights": {
+      "skill": 0.4,
+      "experience": 0.35,
+      "education": 0.15,
+      "semantic": 0.1
+    },
+    "status": "Active",
+    "created_at": "2026-08-15T09:00:00Z"
+  },
+  {
+    "id": "job-102",
+    "title": "Lead AI / ML Product Manager",
+    "department": "Product",
+    "client_name": "Apex AI Labs",
+    "location": "Hybrid / San Francisco, CA",
+    "employment_type": "Full-Time",
+    "salary_range": "$160,000 - $200,000",
+    "description": "Apex AI Labs is looking for a Lead AI/ML Product Manager to drive product roadmap for LLM-powered enterprise automation agents. You will work closely with research scientists, data engineers, and enterprise customers to define model performance benchmarks, evaluation pipelines, fine-tuning features, and API integrations.",
+    "required_skills": [
+      "Product Management",
+      "Machine Learning",
+      "LLMs",
+      "Agile/Scrum",
+      "API Design",
+      "Data Analytics"
+    ],
+    "preferred_skills": [
+      "Python",
+      "LangChain",
+      "Prompt Engineering",
+      "SQL",
+      "User Research",
+      "A/B Testing"
+    ],
+    "min_experience_years": 6,
+    "required_education": "Bachelor's or Master's in STEM or Business",
+    "custom_criteria": [
+      "Proven track record launching enterprise AI products",
+      "Strong technical background in NLP/Generative AI"
+    ],
+    "weights": {
+      "skill": 0.35,
+      "experience": 0.4,
+      "education": 0.15,
+      "semantic": 0.1
+    },
+    "status": "Active",
+    "created_at": "2026-08-18T10:30:00Z"
+  },
+  {
+    "id": "job-103",
+    "title": "Principal Cloud Infrastructure Architect",
+    "department": "Cloud & Infrastructure",
+    "client_name": "Global HealthCloud Solutions",
+    "location": "Remote / Austin, TX",
+    "employment_type": "Contract (12 Months)",
+    "salary_range": "$95 - $120 / hr",
+    "description": "Seeking a Principal Cloud Architect to design HIPAA-compliant multi-region AWS and Azure cloud architectures. Responsibilities include implementing Infrastructure as Code (Terraform), establishing zero-trust security postures, managing Kubernetes clusters (EKS/AKS), and optimizing cloud spend across enterprise workloads.",
+    "required_skills": [
+      "AWS",
+      "Terraform",
+      "Kubernetes",
+      "Cloud Security",
+      "CI/CD",
+      "Linux",
+      "Python"
+    ],
+    "preferred_skills": [
+      "Azure",
+      "HIPAA Compliance",
+      "Ansible",
+      "Datadog",
+      "Serverless",
+      "BGP / Networking"
+    ],
+    "min_experience_years": 8,
+    "required_education": "Bachelor's in Computer Engineering, CS, or IT",
+    "custom_criteria": [
+      "AWS Certified Solutions Architect Professional",
+      "Healthcare or regulated industry experience"
+    ],
+    "weights": {
+      "skill": 0.45,
+      "experience": 0.35,
+      "education": 0.1,
+      "semantic": 0.1
+    },
+    "status": "Active",
+    "created_at": "2026-08-20T14:15:00Z"
+  },
+  {
+    "id": "job-104",
+    "title": "Senior Healthcare Data Analyst",
+    "department": "Analytics",
+    "client_name": "OmniMed Analytics",
+    "location": "Boston, MA",
+    "employment_type": "Full-Time",
+    "salary_range": "$110,000 - $135,000",
+    "description": "OmniMed Analytics is seeking a Data Analyst with extensive experience in SQL, Python, Tableau, and health data pipelines (EHR, claims). You will build executive dashboards, perform cohort analysis, analyze clinical trial metrics, and present actionable insights to medical directors and operations leads.",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Tableau",
+      "Data Visualization",
+      "ETL",
+      "Healthcare Data"
+    ],
+    "preferred_skills": [
+      "R",
+      "Snowflake",
+      "dbt",
+      "PowerBI",
+      "Statistical Analysis",
+      "ICD-10 / Claims"
+    ],
+    "min_experience_years": 4,
+    "required_education": "Bachelor's in Health Informatics, Data Science, Statistics, or CS",
+    "custom_criteria": [
+      "Experience with large-scale clinical claims or EHR datasets"
+    ],
+    "weights": {
+      "skill": 0.4,
+      "experience": 0.3,
+      "education": 0.2,
+      "semantic": 0.1
+    },
+    "status": "Active",
+    "created_at": "2026-08-22T11:00:00Z"
+  }
+]
