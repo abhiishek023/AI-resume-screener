@@ -3,6 +3,8 @@ Data Store service for AI Resume Screener Application
 Handles JSON persistence for Jobs, Candidates, Screening Runs, and API Keys.
 """
 import json
+import hashlib
+import re
 import os
 import uuid
 from datetime import datetime
@@ -122,13 +124,36 @@ class DataStore:
         return None
 
     def add_candidate(self, candidate_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Add candidate while preventing duplicate records."""
         candidates = self.get_candidates()
-        if "id" not in candidate_data or not candidate_data["id"]:
-            candidate_data["id"] = f"cand-{uuid.uuid4().hex[:6]}"
-        if "created_at" not in candidate_data:
-            candidate_data["created_at"] = datetime.now().isoformat()
-        if "stage" not in candidate_data:
-            candidate_data["stage"] = "Applied"
+
+        email = str(candidate_data.get("email") or "").strip().lower()
+        phone = re.sub(r"\D", "", str(candidate_data.get("phone") or ""))
+        raw_text = str(candidate_data.get("raw_text") or "").strip().lower()
+        fingerprint = hashlib.sha256(
+            re.sub(r"\s+", " ", raw_text).encode("utf-8")
+        ).hexdigest() if raw_text else ""
+
+        for existing in candidates:
+            old_email = str(existing.get("email") or "").strip().lower()
+            old_phone = re.sub(r"\D", "", str(existing.get("phone") or ""))
+
+            if email and email != "candidate@example.com" and old_email == email:
+                return existing
+
+            if len(phone) >= 8 and old_phone == phone:
+                return existing
+
+            if fingerprint and existing.get("resume_fingerprint") == fingerprint:
+                return existing
+
+        candidate_data.setdefault("id", f"cand-{uuid.uuid4().hex[:6]}")
+        candidate_data.setdefault("created_at", datetime.now().isoformat())
+        candidate_data.setdefault("stage", "Applied")
+
+        if fingerprint:
+            candidate_data["resume_fingerprint"] = fingerprint
+
         candidates.insert(0, candidate_data)
         self._save_json(self.candidates_file, candidates)
         return candidate_data
