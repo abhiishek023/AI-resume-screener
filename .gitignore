@@ -25,3 +25,6 @@ data/storage/*.json
 
 # Runtime data and secrets
 data/storage/*.json
+
+# Runtime data and secrets
+data/storage/*.json
