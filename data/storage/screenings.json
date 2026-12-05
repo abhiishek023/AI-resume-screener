@@ -1,5 +1,477 @@
 [
   {
+    "job_id": "job-101",
+    "candidate_id": "cand-008",
+    "candidate_name": "Michael Chang",
+    "current_title": "Lead Software Architect & AI Developer",
+    "overall_match_score": 94.6,
+    "rating": "EXCELLENT",
+    "recommendation": "High Priority Interview - Strongly Recommended",
+    "score_breakdown": {
+      "skill_match_score": 95.0,
+      "experience_score": 91.0,
+      "education_score": 100.0,
+      "semantic_score": 98.0
+    },
+    "skill_analysis": {
+      "matched_required_skills": [
+        "Python",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "REST API",
+        "Docker"
+      ],
+      "missing_required_skills": [],
+      "matched_preferred_skills": [
+        "Kubernetes",
+        "AWS",
+        "GraphQL",
+        "CI/CD"
+      ],
+      "cand_total_skills": 12
+    },
+    "experience_analysis": {
+      "candidate_years": 9,
+      "required_years": 5,
+      "years_delta": 4
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
+        "Exceeds minimum experience threshold with 9 total years vs 5 years required.",
+        "Possesses desirable preferred domain skills: Kubernetes, AWS, GraphQL.",
+        "Holds industry credentials: AWS Certified Solutions Architect."
+      ],
+      "red_flags_and_gaps": [
+        "No critical missing skills or major red flags identified."
+      ],
+      "custom_criteria_eval": [
+        "\u2714 Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
+      ],
+      "suggested_interview_questions": [
+        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
+        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "Michael Chang is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 94.6%. They bring 9 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
+    },
+    "id": "scr-4c8b4a",
+    "timestamp": "2026-12-05T13:29:38.855502"
+  },
+  {
+    "job_id": "job-101",
+    "candidate_id": "cand-007",
+    "candidate_name": "Jordan Miller",
+    "current_title": "Product Marketing Manager",
+    "overall_match_score": 50.8,
+    "rating": "FAIR",
+    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
+    "score_breakdown": {
+      "skill_match_score": 0.0,
+      "experience_score": 91.0,
+      "education_score": 93.0,
+      "semantic_score": 49.9
+    },
+    "skill_analysis": {
+      "matched_required_skills": [],
+      "missing_required_skills": [
+        "Python",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "REST API",
+        "Docker"
+      ],
+      "matched_preferred_skills": [],
+      "cand_total_skills": 7
+    },
+    "experience_analysis": {
+      "candidate_years": 5,
+      "required_years": 5,
+      "years_delta": 0
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
+        "Holds industry credentials: HubSpot Content Marketing Certified."
+      ],
+      "red_flags_and_gaps": [
+        "Lacks explicit documentation for key required skills: Python, React, TypeScript, FastAPI."
+      ],
+      "custom_criteria_eval": [
+        "\u26a0 Verify in Interview: 'Startup or high-growth environment experience' - Requires recruiter confirmation.",
+        "\u26a0 Verify in Interview: 'Experience with high-throughput API design' - Requires recruiter confirmation."
+      ],
+      "suggested_interview_questions": [
+        "Technical Depth: 'Can you describe your hands-on exposure to Python, or how you would quickly ramp up if hired?'",
+        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "Jordan Miller scored 50.8% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in certain areas, they fall short on Python, React. Consider as secondary candidate."
+    },
+    "id": "scr-b0ec96",
+    "timestamp": "2026-12-05T13:29:38.826895"
+  },
+  {
+    "job_id": "job-101",
+    "candidate_id": "cand-006",
+    "candidate_name": "Priya Sharma",
+    "current_title": "DevOps Engineer",
+    "overall_match_score": 66.3,
+    "rating": "FAIR",
+    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
+    "score_breakdown": {
+      "skill_match_score": 29.3,
+      "experience_score": 91.0,
+      "education_score": 93.0,
+      "semantic_score": 88.2
+    },
+    "skill_analysis": {
+      "matched_required_skills": [
+        "Python",
+        "Docker"
+      ],
+      "missing_required_skills": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "REST API"
+      ],
+      "matched_preferred_skills": [
+        "AWS",
+        "CI/CD"
+      ],
+      "cand_total_skills": 9
+    },
+    "experience_analysis": {
+      "candidate_years": 5,
+      "required_years": 5,
+      "years_delta": 0
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Demonstrates core competency in required technical stack: Python, Docker.",
+        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
+        "Possesses desirable preferred domain skills: AWS, CI/CD.",
+        "Holds industry credentials: AWS Certified Solutions Architect Associate."
+      ],
+      "red_flags_and_gaps": [
+        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
+      ],
+      "custom_criteria_eval": [
+        "\u2714 Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
+      ],
+      "suggested_interview_questions": [
+        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
+        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "Priya Sharma scored 66.3% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
+    },
+    "id": "scr-5df21c",
+    "timestamp": "2026-12-05T13:29:38.801743"
+  },
+  {
+    "job_id": "job-101",
+    "candidate_id": "cand-005",
+    "candidate_name": "Alex Chen",
+    "current_title": "Full Stack Developer",
+    "overall_match_score": 77.4,
+    "rating": "GOOD",
+    "recommendation": "Qualified Candidate - Recommended for Technical Screen",
+    "score_breakdown": {
+      "skill_match_score": 60.7,
+      "experience_score": 86.0,
+      "education_score": 88.0,
+      "semantic_score": 98.0
+    },
+    "skill_analysis": {
+      "matched_required_skills": [
+        "Python",
+        "React",
+        "PostgreSQL",
+        "REST API",
+        "Docker"
+      ],
+      "missing_required_skills": [
+        "TypeScript",
+        "FastAPI"
+      ],
+      "matched_preferred_skills": [],
+      "cand_total_skills": 9
+    },
+    "experience_analysis": {
+      "candidate_years": 4,
+      "required_years": 5,
+      "years_delta": -1
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Demonstrates core competency in required technical stack: Python, React, PostgreSQL, REST API.",
+        "Brings 4 years of targeted experience in relevant industry functions."
+      ],
+      "red_flags_and_gaps": [
+        "Lacks explicit documentation for key required skills: TypeScript, FastAPI.",
+        "Experience deficit: 4 years total experience versus 5 years required for senior level."
+      ],
+      "custom_criteria_eval": [
+        "\u2714 Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
+      ],
+      "suggested_interview_questions": [
+        "Technical Depth: 'Can you describe your hands-on exposure to TypeScript, or how you would quickly ramp up if hired?'",
+        "Seniority & Autonomy: 'Given this position target is 5+ years of experience, walk us through a complex project where you operated with high autonomy.'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "Alex Chen is a Good fit for Senior Full Stack Engineer (Python & React) with an overall match score of 77.4%. They bring 4 years of experience with verified expertise in Python, React, PostgreSQL. Highly recommended for client submission."
+    },
+    "id": "scr-543ef7",
+    "timestamp": "2026-12-05T13:29:38.756508"
+  },
+  {
+    "job_id": "job-101",
+    "candidate_id": "cand-004",
+    "candidate_name": "Elena Rostova",
+    "current_title": "Lead Healthcare Data Analyst",
+    "overall_match_score": 58.0,
+    "rating": "FAIR",
+    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
+    "score_breakdown": {
+      "skill_match_score": 12.1,
+      "experience_score": 91.0,
+      "education_score": 100.0,
+      "semantic_score": 63.3
+    },
+    "skill_analysis": {
+      "matched_required_skills": [
+        "Python"
+      ],
+      "missing_required_skills": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "REST API",
+        "Docker"
+      ],
+      "matched_preferred_skills": [],
+      "cand_total_skills": 11
+    },
+    "experience_analysis": {
+      "candidate_years": 6,
+      "required_years": 5,
+      "years_delta": 1
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Demonstrates core competency in required technical stack: Python.",
+        "Exceeds minimum experience threshold with 6 total years vs 5 years required.",
+        "Holds industry credentials: Tableau Desktop Certified Professional."
+      ],
+      "red_flags_and_gaps": [
+        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
+      ],
+      "custom_criteria_eval": [
+        "\u2714 Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
+      ],
+      "suggested_interview_questions": [
+        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
+        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "Elena Rostova scored 58.0% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
+    },
+    "id": "scr-1cca14",
+    "timestamp": "2026-12-05T13:29:38.707991"
+  },
+  {
+    "job_id": "job-101",
+    "candidate_id": "cand-003",
+    "candidate_name": "David Thorne",
+    "current_title": "Principal Cloud Architect",
+    "overall_match_score": 67.1,
+    "rating": "FAIR",
+    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
+    "score_breakdown": {
+      "skill_match_score": 31.8,
+      "experience_score": 91.0,
+      "education_score": 98.0,
+      "semantic_score": 78.6
+    },
+    "skill_analysis": {
+      "matched_required_skills": [
+        "Python",
+        "Docker"
+      ],
+      "missing_required_skills": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "REST API"
+      ],
+      "matched_preferred_skills": [
+        "Kubernetes",
+        "AWS",
+        "CI/CD"
+      ],
+      "cand_total_skills": 12
+    },
+    "experience_analysis": {
+      "candidate_years": 11,
+      "required_years": 5,
+      "years_delta": 6
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Demonstrates core competency in required technical stack: Python, Docker.",
+        "Exceeds minimum experience threshold with 11 total years vs 5 years required.",
+        "Possesses desirable preferred domain skills: Kubernetes, AWS, CI/CD.",
+        "Holds industry credentials: AWS Certified Solutions Architect Professional, Certified Kubernetes Administrator (CKA)."
+      ],
+      "red_flags_and_gaps": [
+        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
+      ],
+      "custom_criteria_eval": [
+        "\u2714 Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
+      ],
+      "suggested_interview_questions": [
+        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
+        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "David Thorne scored 67.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
+    },
+    "id": "scr-034f40",
+    "timestamp": "2026-12-05T13:29:38.652912"
+  },
+  {
+    "job_id": "job-101",
+    "candidate_id": "cand-002",
+    "candidate_name": "Marcus Vance",
+    "current_title": "Senior AI Product Manager",
+    "overall_match_score": 59.1,
+    "rating": "FAIR",
+    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
+    "score_breakdown": {
+      "skill_match_score": 12.1,
+      "experience_score": 91.0,
+      "education_score": 100.0,
+      "semantic_score": 73.7
+    },
+    "skill_analysis": {
+      "matched_required_skills": [
+        "Python"
+      ],
+      "missing_required_skills": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "REST API",
+        "Docker"
+      ],
+      "matched_preferred_skills": [],
+      "cand_total_skills": 11
+    },
+    "experience_analysis": {
+      "candidate_years": 8,
+      "required_years": 5,
+      "years_delta": 3
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Demonstrates core competency in required technical stack: Python.",
+        "Exceeds minimum experience threshold with 8 total years vs 5 years required.",
+        "Holds industry credentials: Certified Scrum Product Owner (CSPO)."
+      ],
+      "red_flags_and_gaps": [
+        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
+      ],
+      "custom_criteria_eval": [
+        "\u2714 Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
+      ],
+      "suggested_interview_questions": [
+        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
+        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "Marcus Vance scored 59.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
+    },
+    "id": "scr-67c39f",
+    "timestamp": "2026-12-05T13:29:38.604519"
+  },
+  {
+    "job_id": "job-101",
+    "candidate_id": "cand-001",
+    "candidate_name": "Sarah Jenkins",
+    "current_title": "Senior Full Stack Engineer",
+    "overall_match_score": 95.8,
+    "rating": "EXCELLENT",
+    "recommendation": "High Priority Interview - Strongly Recommended",
+    "score_breakdown": {
+      "skill_match_score": 92.5,
+      "experience_score": 100.0,
+      "education_score": 93.0,
+      "semantic_score": 98.0
+    },
+    "skill_analysis": {
+      "matched_required_skills": [
+        "Python",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "REST API",
+        "Docker"
+      ],
+      "missing_required_skills": [],
+      "matched_preferred_skills": [
+        "AWS",
+        "Redis",
+        "CI/CD"
+      ],
+      "cand_total_skills": 12
+    },
+    "experience_analysis": {
+      "candidate_years": 7,
+      "required_years": 5,
+      "years_delta": 2
+    },
+    "qualitative_synthesis": {
+      "key_strengths": [
+        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
+        "Exceeds minimum experience threshold with 7 total years vs 5 years required.",
+        "Possesses desirable preferred domain skills: AWS, Redis, CI/CD.",
+        "Holds industry credentials: AWS Certified Developer Associate."
+      ],
+      "red_flags_and_gaps": [
+        "No critical missing skills or major red flags identified."
+      ],
+      "custom_criteria_eval": [
+        "\u2714 Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
+      ],
+      "suggested_interview_questions": [
+        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
+        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
+        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
+      ],
+      "executive_summary": "Sarah Jenkins is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 95.8%. They bring 7 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
+    },
+    "id": "scr-96ff0d",
+    "timestamp": "2026-12-05T13:29:38.521208"
+  },
+  {
     "job_id": "job-104",
     "candidate_id": "cand-008",
     "candidate_name": "Michael Chang",
@@ -45,7 +517,7 @@
         "Lacks explicit documentation for key required skills: Tableau, Data Visualization, ETL, Healthcare Data."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Tableau, or how you would quickly ramp up if hired?'",
@@ -101,7 +573,7 @@
         "Lacks explicit documentation for key required skills: SQL, Python, Tableau, Data Visualization."
       ],
       "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'Experience with large-scale clinical claims or EHR datasets' - Requires recruiter confirmation."
+        "\u26a0 Verify in Interview: 'Experience with large-scale clinical claims or EHR datasets' - Requires recruiter confirmation."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to SQL, or how you would quickly ramp up if hired?'",
@@ -159,7 +631,7 @@
         "Lacks explicit documentation for key required skills: SQL, Tableau, Data Visualization, ETL."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to SQL, or how you would quickly ramp up if hired?'",
@@ -216,7 +688,7 @@
         "Lacks explicit documentation for key required skills: Tableau, Data Visualization, ETL, Healthcare Data."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Tableau, or how you would quickly ramp up if hired?'",
@@ -277,7 +749,7 @@
         "No critical missing skills or major red flags identified."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Leadership: 'How have you engineered scalable solutions using SQL under tight deadlines?'",
@@ -335,7 +807,7 @@
         "Lacks explicit documentation for key required skills: SQL, Tableau, Data Visualization, ETL."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to SQL, or how you would quickly ramp up if hired?'",
@@ -393,7 +865,7 @@
         "Lacks explicit documentation for key required skills: Tableau, Data Visualization, ETL, Healthcare Data."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Tableau, or how you would quickly ramp up if hired?'",
@@ -451,7 +923,7 @@
         "Lacks explicit documentation for key required skills: Tableau, Data Visualization, ETL, Healthcare Data."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Experience with large-scale clinical claims or EHR datasets' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Tableau, or how you would quickly ramp up if hired?'",
@@ -507,8 +979,8 @@
         "Lacks explicit documentation for key required skills: Terraform, Cloud Security, Linux."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Terraform, or how you would quickly ramp up if hired?'",
@@ -563,8 +1035,8 @@
         "Experience deficit: 5 years total experience versus 8 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
-        "⚠ Verify in Interview: 'Healthcare or regulated industry experience' - Requires recruiter confirmation."
+        "\u2714 Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
+        "\u26a0 Verify in Interview: 'Healthcare or regulated industry experience' - Requires recruiter confirmation."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to AWS, or how you would quickly ramp up if hired?'",
@@ -621,8 +1093,8 @@
         "Experience deficit: 5 years total experience versus 8 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Kubernetes, or how you would quickly ramp up if hired?'",
@@ -678,8 +1150,8 @@
         "Experience deficit: 4 years total experience versus 8 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'AWS Certified Solutions Architect Professional' - Requires recruiter confirmation.",
-        "✔ Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
+        "\u26a0 Verify in Interview: 'AWS Certified Solutions Architect Professional' - Requires recruiter confirmation.",
+        "\u2714 Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to AWS, or how you would quickly ramp up if hired?'",
@@ -736,8 +1208,8 @@
         "Experience deficit: 6 years total experience versus 8 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'AWS Certified Solutions Architect Professional' - Requires recruiter confirmation.",
-        "✔ Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
+        "\u26a0 Verify in Interview: 'AWS Certified Solutions Architect Professional' - Requires recruiter confirmation.",
+        "\u2714 Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to AWS, or how you would quickly ramp up if hired?'",
@@ -798,8 +1270,8 @@
         "No critical missing skills or major red flags identified."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Leadership: 'How have you engineered scalable solutions using AWS under tight deadlines?'",
@@ -855,8 +1327,8 @@
         "Lacks explicit documentation for key required skills: AWS, Terraform, Kubernetes, Cloud Security."
       ],
       "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'AWS Certified Solutions Architect Professional' - Requires recruiter confirmation.",
-        "✔ Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
+        "\u26a0 Verify in Interview: 'AWS Certified Solutions Architect Professional' - Requires recruiter confirmation.",
+        "\u2714 Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to AWS, or how you would quickly ramp up if hired?'",
@@ -913,8 +1385,8 @@
         "Experience deficit: 7 years total experience versus 8 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'AWS Certified Solutions Architect Professional' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Healthcare or regulated industry experience' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Terraform, or how you would quickly ramp up if hired?'",
@@ -973,8 +1445,8 @@
         "Lacks explicit documentation for key required skills: Product Management, LLMs, Agile/Scrum, API Design."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Product Management, or how you would quickly ramp up if hired?'",
@@ -1028,8 +1500,8 @@
         "Experience deficit: 5 years total experience versus 6 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Product Management, or how you would quickly ramp up if hired?'",
@@ -1086,8 +1558,8 @@
         "Experience deficit: 5 years total experience versus 6 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Product Management, or how you would quickly ramp up if hired?'",
@@ -1144,8 +1616,8 @@
         "Experience deficit: 4 years total experience versus 6 years required for senior level."
       ],
       "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'Proven track record launching enterprise AI products' - Requires recruiter confirmation.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u26a0 Verify in Interview: 'Proven track record launching enterprise AI products' - Requires recruiter confirmation.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Product Management, or how you would quickly ramp up if hired?'",
@@ -1202,8 +1674,8 @@
         "Lacks explicit documentation for key required skills: Product Management, Machine Learning, LLMs, Agile/Scrum."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Product Management, or how you would quickly ramp up if hired?'",
@@ -1259,8 +1731,8 @@
         "Lacks explicit documentation for key required skills: Product Management, Machine Learning, LLMs, Agile/Scrum."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Product Management, or how you would quickly ramp up if hired?'",
@@ -1321,8 +1793,8 @@
         "No critical missing skills or major red flags identified."
       ],
       "custom_criteria_eval": [
-        "✔ Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u2714 Criteria Met: 'Proven track record launching enterprise AI products' - Evidenced in candidate profile.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Leadership: 'How have you engineered scalable solutions using Product Management under tight deadlines?'",
@@ -1379,8 +1851,8 @@
         "Lacks explicit documentation for key required skills: Product Management, Machine Learning, LLMs, Agile/Scrum."
       ],
       "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'Proven track record launching enterprise AI products' - Requires recruiter confirmation.",
-        "✔ Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
+        "\u26a0 Verify in Interview: 'Proven track record launching enterprise AI products' - Requires recruiter confirmation.",
+        "\u2714 Criteria Met: 'Strong technical background in NLP/Generative AI' - Evidenced in candidate profile."
       ],
       "suggested_interview_questions": [
         "Technical Depth: 'Can you describe your hands-on exposure to Product Management, or how you would quickly ramp up if hired?'",
@@ -1391,950 +1863,6 @@
     },
     "id": "scr-d48436",
     "timestamp": "2026-12-04T22:12:29.701418"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-008",
-    "candidate_name": "Michael Chang",
-    "current_title": "Lead Software Architect & AI Developer",
-    "overall_match_score": 94.6,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 95.0,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "GraphQL",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 9,
-      "required_years": 5,
-      "years_delta": 4
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 9 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, GraphQL.",
-        "Holds industry credentials: AWS Certified Solutions Architect."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Michael Chang is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 94.6%. They bring 9 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-1688ba",
-    "timestamp": "2026-12-04T22:12:26.668513"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-007",
-    "candidate_name": "Jordan Miller",
-    "current_title": "Product Marketing Manager",
-    "overall_match_score": 50.8,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 0.0,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 49.9
-    },
-    "skill_analysis": {
-      "matched_required_skills": [],
-      "missing_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 7
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Holds industry credentials: HubSpot Content Marketing Certified."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: Python, React, TypeScript, FastAPI."
-      ],
-      "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'Startup or high-growth environment experience' - Requires recruiter confirmation.",
-        "⚠ Verify in Interview: 'Experience with high-throughput API design' - Requires recruiter confirmation."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to Python, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Jordan Miller scored 50.8% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in certain areas, they fall short on Python, React. Consider as secondary candidate."
-    },
-    "id": "scr-8cdfa2",
-    "timestamp": "2026-12-04T22:12:26.650960"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-006",
-    "candidate_name": "Priya Sharma",
-    "current_title": "DevOps Engineer",
-    "overall_match_score": 66.3,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 29.3,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 88.2
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Associate."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Priya Sharma scored 66.3% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-6d0597",
-    "timestamp": "2026-12-04T22:12:26.629899"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-005",
-    "candidate_name": "Alex Chen",
-    "current_title": "Full Stack Developer",
-    "overall_match_score": 77.4,
-    "rating": "GOOD",
-    "recommendation": "Qualified Candidate - Recommended for Technical Screen",
-    "score_breakdown": {
-      "skill_match_score": 60.7,
-      "experience_score": 86.0,
-      "education_score": 88.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "TypeScript",
-        "FastAPI"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 4,
-      "required_years": 5,
-      "years_delta": -1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, PostgreSQL, REST API.",
-        "Brings 4 years of targeted experience in relevant industry functions."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: TypeScript, FastAPI.",
-        "Experience deficit: 4 years total experience versus 5 years required for senior level."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to TypeScript, or how you would quickly ramp up if hired?'",
-        "Seniority & Autonomy: 'Given this position target is 5+ years of experience, walk us through a complex project where you operated with high autonomy.'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Alex Chen is a Good fit for Senior Full Stack Engineer (Python & React) with an overall match score of 77.4%. They bring 4 years of experience with verified expertise in Python, React, PostgreSQL. Highly recommended for client submission."
-    },
-    "id": "scr-004e15",
-    "timestamp": "2026-12-04T22:12:26.604719"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-004",
-    "candidate_name": "Elena Rostova",
-    "current_title": "Lead Healthcare Data Analyst",
-    "overall_match_score": 58.0,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 63.3
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 6,
-      "required_years": 5,
-      "years_delta": 1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 6 total years vs 5 years required.",
-        "Holds industry credentials: Tableau Desktop Certified Professional."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Elena Rostova scored 58.0% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-cdb2cb",
-    "timestamp": "2026-12-04T22:12:26.583199"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-003",
-    "candidate_name": "David Thorne",
-    "current_title": "Principal Cloud Architect",
-    "overall_match_score": 67.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 31.8,
-      "experience_score": 91.0,
-      "education_score": 98.0,
-      "semantic_score": 78.6
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 11,
-      "required_years": 5,
-      "years_delta": 6
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 11 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Professional, Certified Kubernetes Administrator (CKA)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "David Thorne scored 67.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-a517bf",
-    "timestamp": "2026-12-04T22:12:26.563056"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-002",
-    "candidate_name": "Marcus Vance",
-    "current_title": "Senior AI Product Manager",
-    "overall_match_score": 59.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 73.7
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 8,
-      "required_years": 5,
-      "years_delta": 3
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 8 total years vs 5 years required.",
-        "Holds industry credentials: Certified Scrum Product Owner (CSPO)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Marcus Vance scored 59.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-5390d5",
-    "timestamp": "2026-12-04T22:12:26.542744"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-001",
-    "candidate_name": "Sarah Jenkins",
-    "current_title": "Senior Full Stack Engineer",
-    "overall_match_score": 95.8,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 92.5,
-      "experience_score": 100.0,
-      "education_score": 93.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "AWS",
-        "Redis",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 7,
-      "required_years": 5,
-      "years_delta": 2
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 7 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, Redis, CI/CD.",
-        "Holds industry credentials: AWS Certified Developer Associate."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Sarah Jenkins is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 95.8%. They bring 7 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-a2c83a",
-    "timestamp": "2026-12-04T22:12:26.525634"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-008",
-    "candidate_name": "Michael Chang",
-    "current_title": "Lead Software Architect & AI Developer",
-    "overall_match_score": 94.6,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 95.0,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "GraphQL",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 9,
-      "required_years": 5,
-      "years_delta": 4
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 9 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, GraphQL.",
-        "Holds industry credentials: AWS Certified Solutions Architect."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Michael Chang is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 94.6%. They bring 9 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-25c19b",
-    "timestamp": "2026-12-04T22:10:54.798535"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-007",
-    "candidate_name": "Jordan Miller",
-    "current_title": "Product Marketing Manager",
-    "overall_match_score": 50.8,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 0.0,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 49.9
-    },
-    "skill_analysis": {
-      "matched_required_skills": [],
-      "missing_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 7
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Holds industry credentials: HubSpot Content Marketing Certified."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: Python, React, TypeScript, FastAPI."
-      ],
-      "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'Startup or high-growth environment experience' - Requires recruiter confirmation.",
-        "⚠ Verify in Interview: 'Experience with high-throughput API design' - Requires recruiter confirmation."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to Python, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Jordan Miller scored 50.8% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in certain areas, they fall short on Python, React. Consider as secondary candidate."
-    },
-    "id": "scr-54ecf3",
-    "timestamp": "2026-12-04T22:10:54.789915"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-006",
-    "candidate_name": "Priya Sharma",
-    "current_title": "DevOps Engineer",
-    "overall_match_score": 66.3,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 29.3,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 88.2
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Associate."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Priya Sharma scored 66.3% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-e5bbc1",
-    "timestamp": "2026-12-04T22:10:54.776980"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-005",
-    "candidate_name": "Alex Chen",
-    "current_title": "Full Stack Developer",
-    "overall_match_score": 77.4,
-    "rating": "GOOD",
-    "recommendation": "Qualified Candidate - Recommended for Technical Screen",
-    "score_breakdown": {
-      "skill_match_score": 60.7,
-      "experience_score": 86.0,
-      "education_score": 88.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "TypeScript",
-        "FastAPI"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 4,
-      "required_years": 5,
-      "years_delta": -1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, PostgreSQL, REST API.",
-        "Brings 4 years of targeted experience in relevant industry functions."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: TypeScript, FastAPI.",
-        "Experience deficit: 4 years total experience versus 5 years required for senior level."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to TypeScript, or how you would quickly ramp up if hired?'",
-        "Seniority & Autonomy: 'Given this position target is 5+ years of experience, walk us through a complex project where you operated with high autonomy.'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Alex Chen is a Good fit for Senior Full Stack Engineer (Python & React) with an overall match score of 77.4%. They bring 4 years of experience with verified expertise in Python, React, PostgreSQL. Highly recommended for client submission."
-    },
-    "id": "scr-8dd45f",
-    "timestamp": "2026-12-04T22:10:54.757541"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-004",
-    "candidate_name": "Elena Rostova",
-    "current_title": "Lead Healthcare Data Analyst",
-    "overall_match_score": 58.0,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 63.3
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 6,
-      "required_years": 5,
-      "years_delta": 1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 6 total years vs 5 years required.",
-        "Holds industry credentials: Tableau Desktop Certified Professional."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Elena Rostova scored 58.0% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-4504fc",
-    "timestamp": "2026-12-04T22:10:54.739786"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-003",
-    "candidate_name": "David Thorne",
-    "current_title": "Principal Cloud Architect",
-    "overall_match_score": 67.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 31.8,
-      "experience_score": 91.0,
-      "education_score": 98.0,
-      "semantic_score": 78.6
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 11,
-      "required_years": 5,
-      "years_delta": 6
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 11 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Professional, Certified Kubernetes Administrator (CKA)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "David Thorne scored 67.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-3651a0",
-    "timestamp": "2026-12-04T22:10:54.712279"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-002",
-    "candidate_name": "Marcus Vance",
-    "current_title": "Senior AI Product Manager",
-    "overall_match_score": 59.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 73.7
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 8,
-      "required_years": 5,
-      "years_delta": 3
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 8 total years vs 5 years required.",
-        "Holds industry credentials: Certified Scrum Product Owner (CSPO)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Marcus Vance scored 59.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-d99522",
-    "timestamp": "2026-12-04T22:10:54.698322"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-001",
-    "candidate_name": "Sarah Jenkins",
-    "current_title": "Senior Full Stack Engineer",
-    "overall_match_score": 95.8,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 92.5,
-      "experience_score": 100.0,
-      "education_score": 93.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "AWS",
-        "Redis",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 7,
-      "required_years": 5,
-      "years_delta": 2
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 7 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, Redis, CI/CD.",
-        "Holds industry credentials: AWS Certified Developer Associate."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Sarah Jenkins is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 95.8%. They bring 7 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-cb06e4",
-    "timestamp": "2026-12-04T22:10:54.670065"
   },
   {
     "job_id": "job-660186",
@@ -2702,1010 +2230,5 @@
     },
     "id": "scr-903082",
     "timestamp": "2026-09-01T15:41:55.648342"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-008",
-    "candidate_name": "Michael Chang",
-    "current_title": "Lead Software Architect & AI Developer",
-    "overall_match_score": 94.6,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 95.0,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "GraphQL",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 9,
-      "required_years": 5,
-      "years_delta": 4
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 9 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, GraphQL.",
-        "Holds industry credentials: AWS Certified Solutions Architect."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Michael Chang is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 94.6%. They bring 9 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-d1d32b",
-    "timestamp": "2026-09-01T15:41:30.054574"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-007",
-    "candidate_name": "Jordan Miller",
-    "current_title": "Product Marketing Manager",
-    "overall_match_score": 50.8,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 0.0,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 49.9
-    },
-    "skill_analysis": {
-      "matched_required_skills": [],
-      "missing_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 7
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Holds industry credentials: HubSpot Content Marketing Certified."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: Python, React, TypeScript, FastAPI."
-      ],
-      "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'Startup or high-growth environment experience' - Requires recruiter confirmation.",
-        "⚠ Verify in Interview: 'Experience with high-throughput API design' - Requires recruiter confirmation."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to Python, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Jordan Miller scored 50.8% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in certain areas, they fall short on Python, React. Consider as secondary candidate."
-    },
-    "id": "scr-d8ee1d",
-    "timestamp": "2026-09-01T15:41:30.043885"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-006",
-    "candidate_name": "Priya Sharma",
-    "current_title": "DevOps Engineer",
-    "overall_match_score": 66.3,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 29.3,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 88.2
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Associate."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Priya Sharma scored 66.3% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-55ddb3",
-    "timestamp": "2026-09-01T15:41:30.035756"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-005",
-    "candidate_name": "Alex Chen",
-    "current_title": "Full Stack Developer",
-    "overall_match_score": 77.4,
-    "rating": "GOOD",
-    "recommendation": "Qualified Candidate - Recommended for Technical Screen",
-    "score_breakdown": {
-      "skill_match_score": 60.7,
-      "experience_score": 86.0,
-      "education_score": 88.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "TypeScript",
-        "FastAPI"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 4,
-      "required_years": 5,
-      "years_delta": -1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, PostgreSQL, REST API.",
-        "Brings 4 years of targeted experience in relevant industry functions."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: TypeScript, FastAPI.",
-        "Experience deficit: 4 years total experience versus 5 years required for senior level."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to TypeScript, or how you would quickly ramp up if hired?'",
-        "Seniority & Autonomy: 'Given this position target is 5+ years of experience, walk us through a complex project where you operated with high autonomy.'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Alex Chen is a Good fit for Senior Full Stack Engineer (Python & React) with an overall match score of 77.4%. They bring 4 years of experience with verified expertise in Python, React, PostgreSQL. Highly recommended for client submission."
-    },
-    "id": "scr-6d592d",
-    "timestamp": "2026-09-01T15:41:30.029082"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-004",
-    "candidate_name": "Elena Rostova",
-    "current_title": "Lead Healthcare Data Analyst",
-    "overall_match_score": 58.0,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 63.3
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 6,
-      "required_years": 5,
-      "years_delta": 1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 6 total years vs 5 years required.",
-        "Holds industry credentials: Tableau Desktop Certified Professional."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Elena Rostova scored 58.0% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-09fa18",
-    "timestamp": "2026-09-01T15:41:30.025283"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-003",
-    "candidate_name": "David Thorne",
-    "current_title": "Principal Cloud Architect",
-    "overall_match_score": 67.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 31.8,
-      "experience_score": 91.0,
-      "education_score": 98.0,
-      "semantic_score": 78.6
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 11,
-      "required_years": 5,
-      "years_delta": 6
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 11 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Professional, Certified Kubernetes Administrator (CKA)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "David Thorne scored 67.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-0a7b60",
-    "timestamp": "2026-09-01T15:41:30.021179"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-002",
-    "candidate_name": "Marcus Vance",
-    "current_title": "Senior AI Product Manager",
-    "overall_match_score": 59.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 73.7
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 8,
-      "required_years": 5,
-      "years_delta": 3
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 8 total years vs 5 years required.",
-        "Holds industry credentials: Certified Scrum Product Owner (CSPO)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Marcus Vance scored 59.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-07ba2f",
-    "timestamp": "2026-09-01T15:41:30.017475"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-001",
-    "candidate_name": "Sarah Jenkins",
-    "current_title": "Senior Full Stack Engineer",
-    "overall_match_score": 95.8,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 92.5,
-      "experience_score": 100.0,
-      "education_score": 93.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "AWS",
-        "Redis",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 7,
-      "required_years": 5,
-      "years_delta": 2
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 7 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, Redis, CI/CD.",
-        "Holds industry credentials: AWS Certified Developer Associate."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Sarah Jenkins is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 95.8%. They bring 7 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-1543df",
-    "timestamp": "2026-09-01T15:41:30.013081"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-008",
-    "candidate_name": "Michael Chang",
-    "current_title": "Lead Software Architect & AI Developer",
-    "overall_match_score": 94.6,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 95.0,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "GraphQL",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 9,
-      "required_years": 5,
-      "years_delta": 4
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 9 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, GraphQL.",
-        "Holds industry credentials: AWS Certified Solutions Architect."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Michael Chang is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 94.6%. They bring 9 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-b61dca",
-    "timestamp": "2026-09-01T15:34:00.041869"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-007",
-    "candidate_name": "Jordan Miller",
-    "current_title": "Product Marketing Manager",
-    "overall_match_score": 50.8,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 0.0,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 49.9
-    },
-    "skill_analysis": {
-      "matched_required_skills": [],
-      "missing_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 7
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Holds industry credentials: HubSpot Content Marketing Certified."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: Python, React, TypeScript, FastAPI."
-      ],
-      "custom_criteria_eval": [
-        "⚠ Verify in Interview: 'Startup or high-growth environment experience' - Requires recruiter confirmation.",
-        "⚠ Verify in Interview: 'Experience with high-throughput API design' - Requires recruiter confirmation."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to Python, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Jordan Miller scored 50.8% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in certain areas, they fall short on Python, React. Consider as secondary candidate."
-    },
-    "id": "scr-1ce166",
-    "timestamp": "2026-09-01T15:34:00.035927"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-006",
-    "candidate_name": "Priya Sharma",
-    "current_title": "DevOps Engineer",
-    "overall_match_score": 66.3,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 29.3,
-      "experience_score": 91.0,
-      "education_score": 93.0,
-      "semantic_score": 88.2
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 5,
-      "required_years": 5,
-      "years_delta": 0
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 5 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Associate."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Priya Sharma scored 66.3% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-4f23ab",
-    "timestamp": "2026-09-01T15:34:00.027469"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-005",
-    "candidate_name": "Alex Chen",
-    "current_title": "Full Stack Developer",
-    "overall_match_score": 77.4,
-    "rating": "GOOD",
-    "recommendation": "Qualified Candidate - Recommended for Technical Screen",
-    "score_breakdown": {
-      "skill_match_score": 60.7,
-      "experience_score": 86.0,
-      "education_score": 88.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "TypeScript",
-        "FastAPI"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 9
-    },
-    "experience_analysis": {
-      "candidate_years": 4,
-      "required_years": 5,
-      "years_delta": -1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, PostgreSQL, REST API.",
-        "Brings 4 years of targeted experience in relevant industry functions."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: TypeScript, FastAPI.",
-        "Experience deficit: 4 years total experience versus 5 years required for senior level."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to TypeScript, or how you would quickly ramp up if hired?'",
-        "Seniority & Autonomy: 'Given this position target is 5+ years of experience, walk us through a complex project where you operated with high autonomy.'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Alex Chen is a Good fit for Senior Full Stack Engineer (Python & React) with an overall match score of 77.4%. They bring 4 years of experience with verified expertise in Python, React, PostgreSQL. Highly recommended for client submission."
-    },
-    "id": "scr-339998",
-    "timestamp": "2026-09-01T15:34:00.020566"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-004",
-    "candidate_name": "Elena Rostova",
-    "current_title": "Lead Healthcare Data Analyst",
-    "overall_match_score": 58.0,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 63.3
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 6,
-      "required_years": 5,
-      "years_delta": 1
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 6 total years vs 5 years required.",
-        "Holds industry credentials: Tableau Desktop Certified Professional."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Elena Rostova scored 58.0% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-28d4f5",
-    "timestamp": "2026-09-01T15:34:00.004966"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-003",
-    "candidate_name": "David Thorne",
-    "current_title": "Principal Cloud Architect",
-    "overall_match_score": 67.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 31.8,
-      "experience_score": 91.0,
-      "education_score": 98.0,
-      "semantic_score": 78.6
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "Docker"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API"
-      ],
-      "matched_preferred_skills": [
-        "Kubernetes",
-        "AWS",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 11,
-      "required_years": 5,
-      "years_delta": 6
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, Docker.",
-        "Exceeds minimum experience threshold with 11 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: Kubernetes, AWS, CI/CD.",
-        "Holds industry credentials: AWS Certified Solutions Architect Professional, Certified Kubernetes Administrator (CKA)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "David Thorne scored 67.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, Docker, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-adb145",
-    "timestamp": "2026-09-01T15:33:59.998253"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-002",
-    "candidate_name": "Marcus Vance",
-    "current_title": "Senior AI Product Manager",
-    "overall_match_score": 59.1,
-    "rating": "FAIR",
-    "recommendation": "Secondary Pipeline - Reserve / Possible Gap Fill",
-    "score_breakdown": {
-      "skill_match_score": 12.1,
-      "experience_score": 91.0,
-      "education_score": 100.0,
-      "semantic_score": 73.7
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python"
-      ],
-      "missing_required_skills": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "matched_preferred_skills": [],
-      "cand_total_skills": 11
-    },
-    "experience_analysis": {
-      "candidate_years": 8,
-      "required_years": 5,
-      "years_delta": 3
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python.",
-        "Exceeds minimum experience threshold with 8 total years vs 5 years required.",
-        "Holds industry credentials: Certified Scrum Product Owner (CSPO)."
-      ],
-      "red_flags_and_gaps": [
-        "Lacks explicit documentation for key required skills: React, TypeScript, FastAPI, PostgreSQL."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Depth: 'Can you describe your hands-on exposure to React, or how you would quickly ramp up if hired?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Marcus Vance scored 59.1% (Fair Fit) for Senior Full Stack Engineer (Python & React). While they show potential in Python, they fall short on React, TypeScript. Consider as secondary candidate."
-    },
-    "id": "scr-7c9c93",
-    "timestamp": "2026-09-01T15:33:59.994092"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-001",
-    "candidate_name": "Sarah Jenkins",
-    "current_title": "Senior Full Stack Engineer",
-    "overall_match_score": 95.8,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 92.5,
-      "experience_score": 100.0,
-      "education_score": 93.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "AWS",
-        "Redis",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 7,
-      "required_years": 5,
-      "years_delta": 2
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 7 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, Redis, CI/CD.",
-        "Holds industry credentials: AWS Certified Developer Associate."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Sarah Jenkins is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 95.8%. They bring 7 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-51e30f",
-    "timestamp": "2026-09-01T15:33:59.990955"
-  },
-  {
-    "job_id": "job-101",
-    "candidate_id": "cand-001",
-    "candidate_name": "Sarah Jenkins",
-    "current_title": "Senior Full Stack Engineer",
-    "overall_match_score": 95.8,
-    "rating": "EXCELLENT",
-    "recommendation": "High Priority Interview - Strongly Recommended",
-    "score_breakdown": {
-      "skill_match_score": 92.5,
-      "experience_score": 100.0,
-      "education_score": 93.0,
-      "semantic_score": 98.0
-    },
-    "skill_analysis": {
-      "matched_required_skills": [
-        "Python",
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "PostgreSQL",
-        "REST API",
-        "Docker"
-      ],
-      "missing_required_skills": [],
-      "matched_preferred_skills": [
-        "AWS",
-        "Redis",
-        "CI/CD"
-      ],
-      "cand_total_skills": 12
-    },
-    "experience_analysis": {
-      "candidate_years": 7,
-      "required_years": 5,
-      "years_delta": 2
-    },
-    "qualitative_synthesis": {
-      "key_strengths": [
-        "Demonstrates core competency in required technical stack: Python, React, TypeScript, FastAPI.",
-        "Exceeds minimum experience threshold with 7 total years vs 5 years required.",
-        "Possesses desirable preferred domain skills: AWS, Redis, CI/CD.",
-        "Holds industry credentials: AWS Certified Developer Associate."
-      ],
-      "red_flags_and_gaps": [
-        "No critical missing skills or major red flags identified."
-      ],
-      "custom_criteria_eval": [
-        "✔ Criteria Met: 'Startup or high-growth environment experience' - Evidenced in candidate profile.",
-        "✔ Criteria Met: 'Experience with high-throughput API design' - Evidenced in candidate profile."
-      ],
-      "suggested_interview_questions": [
-        "Technical Leadership: 'How have you engineered scalable solutions using Python under tight deadlines?'",
-        "Architecture & Ownership: 'Tell us about a time you led the architectural redesign of an enterprise system. What trade-offs did you make?'",
-        "Culture & Problem Solving: 'Describe a challenging scenario where a production system broke or project scope shifted. How did you handle stakeholder communication?'"
-      ],
-      "executive_summary": "Sarah Jenkins is a Excellent fit for Senior Full Stack Engineer (Python & React) with an overall match score of 95.8%. They bring 7 years of experience with verified expertise in Python, React, TypeScript. Highly recommended for client submission."
-    },
-    "id": "scr-a1bd82",
-    "timestamp": "2026-09-01T15:33:59.944990"
   }
 ]

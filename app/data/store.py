@@ -170,7 +170,26 @@ class DataStore:
     # --- Screenings ---
     def save_screening_result(self, screening_data: Dict[str, Any]) -> Dict[str, Any]:
         screens = self._read_json(self.screens_file)
-        if "id" not in screening_data or not screening_data["id"]:
+        job_id = screening_data.get("job_id")
+        candidate_id = screening_data.get("candidate_id")
+
+        for i, existing in enumerate(screens):
+            if (job_id and candidate_id
+                and existing.get("job_id") == job_id
+                and existing.get("candidate_id") == candidate_id):
+
+                old_score = float(existing.get("overall_match_score") or 0)
+                new_score = float(screening_data.get("overall_match_score") or 0)
+
+                if new_score >= old_score:
+                    screening_data["id"] = existing.get("id")
+                    screening_data["timestamp"] = datetime.now().isoformat()
+                    screens[i] = screening_data
+
+                self._save_json(self.screens_file, screens)
+                return screens[i]
+
+        if "id" not in screening_data:
             screening_data["id"] = f"scr-{uuid.uuid4().hex[:6]}"
         screening_data["timestamp"] = datetime.now().isoformat()
         screens.insert(0, screening_data)
