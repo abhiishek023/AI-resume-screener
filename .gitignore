@@ -13,3 +13,9 @@ ENV/
 # IDE
 .idea/
 .vscode/
+
+# Local API credentials
+data/storage/api_keys.json
+
+# Runtime data and secrets
+data/storage/*.json
